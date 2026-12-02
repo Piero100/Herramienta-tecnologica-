@@ -1,0 +1,7 @@
+# Los archivos subidos y los resultados NUNCA deben servirse directamente por el navegador.
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Deny from all
+</IfModule>
